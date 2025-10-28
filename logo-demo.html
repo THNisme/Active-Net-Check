@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FPTC Cinema Logo - CGV Style</title>
+    <link rel="stylesheet" href="assets/css/logo.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #2a2a2a 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .demo-section {
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .demo-title {
+            color: #fff;
+            font-size: 24px;
+            margin-bottom: 30px;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .demo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .demo-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .demo-label {
+            color: #999;
+            font-size: 14px;
+            margin-top: 20px;
+            letter-spacing: 1px;
+        }
+
+        .header-demo {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            margin-bottom: 40px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ff0000;
+        }
+
+        .info-box {
+            background: rgba(255, 0, 0, 0.1);
+            border-left: 4px solid #ff0000;
+            padding: 20px;
+            margin: 30px auto;
+            max-width: 800px;
+            color: #fff;
+            border-radius: 4px;
+        }
+
+        .info-box h3 {
+            margin-bottom: 10px;
+            color: #ff0000;
+        }
+
+        .code-box {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px auto;
+            max-width: 800px;
+            overflow-x: auto;
+        }
+
+        .code-box code {
+            color: #00ff00;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Demo -->
+    <div class="header-demo">
+        <div class="fptc-logo-compact">
+            <div class="fptc-logo-container">
+                <div class="fptc-logo">
+                    <span class="fptc-letter">F</span>
+                    <span class="fptc-letter">P</span>
+                    <span class="fptc-letter">T</span>
+                    <span class="fptc-letter">C</span>
+                </div>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">Theaters</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+
+    <div class="demo-section">
+        <h1 class="demo-title">FPTC Cinema Logo Variations</h1>
+        
+        <div class="demo-grid">
+            <!-- Standard Version -->
+            <div class="demo-card">
+                <div class="fptc-logo-container">
+                    <div class="fptc-logo">
+                        <span class="fptc-letter">F</span>
+                        <span class="fptc-letter">P</span>
+                        <span class="fptc-letter">T</span>
+                        <span class="fptc-letter">C</span>
+                    </div>
+                    <span class="fptc-tagline">Cinema</span>
+                </div>
+                <p class="demo-label">Standard Version</p>
+            </div>
+
+            <!-- 3D Effect Version -->
+            <div class="demo-card">
+                <div class="fptc-logo-container fptc-logo-3d">
+                    <div class="fptc-logo">
+                        <span class="fptc-letter">F</span>
+                        <span class="fptc-letter">P</span>
+                        <span class="fptc-letter">T</span>
+                        <span class="fptc-letter">C</span>
+                    </div>
+                    <span class="fptc-tagline">Cinema</span>
+                </div>
+                <p class="demo-label">3D Effect Version</p>
+            </div>
+
+            <!-- Neon Effect Version -->
+            <div class="demo-card">
+                <div class="fptc-logo-container fptc-logo-neon">
+                    <div class="fptc-logo">
+                        <span class="fptc-letter">F</span>
+                        <span class="fptc-letter">P</span>
+                        <span class="fptc-letter">T</span>
+                        <span class="fptc-letter">C</span>
+                    </div>
+                    <span class="fptc-tagline">Cinema</span>
+                </div>
+                <p class="demo-label">Neon Effect Version</p>
+            </div>
+
+            <!-- With Cinema Reel Decoration -->
+            <div class="demo-card">
+                <div class="fptc-logo-container">
+                    <div class="cinema-reel"></div>
+                    <div class="fptc-logo">
+                        <span class="fptc-letter">F</span>
+                        <span class="fptc-letter">P</span>
+                        <span class="fptc-letter">T</span>
+                        <span class="fptc-letter">C</span>
+                    </div>
+                    <span class="fptc-tagline">Cinema</span>
+                </div>
+                <p class="demo-label">With Cinema Reel</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="info-box">
+        <h3>🎬 CGV-Inspired Cinema Logo</h3>
+        <p>This logo features bold, cinematic styling inspired by CGV theaters with:</p>
+        <ul style="margin-top: 10px; margin-left: 20px;">
+            <li>Bold red gradient colors</li>
+            <li>3D text shadows for depth</li>
+            <li>Animated hover effects</li>
+            <li>Shine animation for premium feel</li>
+            <li>Multiple style variations</li>
+        </ul>
+    </div>
+
+    <div class="code-box">
+        <code>
+&lt;!-- How to use in your HTML --&gt;<br>
+&lt;link rel="stylesheet" href="assets/css/logo.css"&gt;<br><br>
+&lt;!-- Standard Logo --&gt;<br>
+&lt;div class="fptc-logo-container"&gt;<br>
+&nbsp;&nbsp;&lt;div class="fptc-logo"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;span class="fptc-letter"&gt;F&lt;/span&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;span class="fptc-letter"&gt;P&lt;/span&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;span class="fptc-letter"&gt;T&lt;/span&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;span class="fptc-letter"&gt;C&lt;/span&gt;<br>
+&nbsp;&nbsp;&lt;/div&gt;<br>
+&nbsp;&nbsp;&lt;span class="fptc-tagline"&gt;Cinema&lt;/span&gt;<br>
+&lt;/div&gt;<br><br>
+&lt;!-- For 3D effect, add class: fptc-logo-3d --&gt;<br>
+&lt;!-- For neon effect, add class: fptc-logo-neon --&gt;<br>
+&lt;!-- For compact navbar, add class: fptc-logo-compact --&gt;
+        </code>
+    </div>
+</body>
+</html>
